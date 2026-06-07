@@ -1,3 +1,5 @@
+ENTREGABLE JORGE RIOS - FELIPE CAMBINDO 
+
 # 🏍️ Sistema de Gestión de Motocicletas - API & App Móvil
 
 Este proyecto consiste en una aplicación móvil e interfaz web desarrollada en **React Native (Expo)** bajo el patrón arquitectónico **MVVM**, la cual consume una API REST propia e independiente construida con **NestJS**. El sistema permite listar, gestionar y almacenar registros de motocicletas incluyendo la subida local de archivos multimedia.
